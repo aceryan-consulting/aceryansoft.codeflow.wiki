@@ -35,6 +35,9 @@ namespace aceryan.codeflow.samples.HelloWorld
     }
 }
 ```
-  
+ 
+## Release Notes
+Plead read [Release notes](https://github.com/aceryan-consulting/aceryansoft.codeflow/blob/develop/src/release.notes.md).     
+   
 Continue reading: [Basic Concepts](https://github.com/aceryan-consulting/aceryansoft.codeflow/wiki/Basic-Concepts)
 
