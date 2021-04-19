@@ -19,13 +19,7 @@ public class AiContext : CodeFlowContext
         {
             // *** no more need since version 1.21.4.19
             // ContextProperties["Customers"] = new ContextProperty(() => Customers, (obj) => { Customers = (List<Customer>)obj; }); 
-        }
-        public override T As<T>()
-        {
-            if (typeof(T) == typeof(AiContext))
-                return this as T;
-            throw new NotImplementedException();
-        }
+        }        
     }
 ```
 
