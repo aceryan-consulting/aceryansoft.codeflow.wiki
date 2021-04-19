@@ -17,10 +17,8 @@ public class AiContext : CodeFlowContext
 
         public AiContext()
         {
-            ContextProperties["Customers"] = new ContextProperty(() => Customers, (obj) => { Customers = (List<Customer>)obj; });
-            ContextProperties["Orders"] = new ContextProperty(() => Orders, (obj) => { Orders = (List<Order>)obj; });
-            ContextProperties["LoyaltyThreshold"] = new ContextProperty(() => LoyaltyThreshold, (obj) => { LoyaltyThreshold = (decimal)obj; });
-            ContextProperties["SpendingThreshold"] = new ContextProperty(() => SpendingThreshold, (obj) => { SpendingThreshold = (decimal)obj; });
+            // *** no more need since version 1.21.4.19
+            // ContextProperties["Customers"] = new ContextProperty(() => Customers, (obj) => { Customers = (List<Customer>)obj; }); 
         }
         public override T As<T>()
         {
@@ -31,7 +29,7 @@ public class AiContext : CodeFlowContext
     }
 ```
 
-Yes, of course you are probably asking yourself why we are writing these weird lines inside our constructor. The answer is simple, our codeflow context is shared between all activities and we only want to use untyped references to interface (ICodeFlowContext) in our activities.
+Keep in mind that the codeflow context is shared between all activities and we only want to use untyped references to interface (ICodeFlowContext) in our activities.
 
 For instance we can use the code bellow to access context properties or collections. 
 ```c# 
